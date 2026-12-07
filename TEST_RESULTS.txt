@@ -1,0 +1,20 @@
+test_15_cycles (test_cell.Tests.test_15_cycles) ... ok
+test_conveyor_and_color (test_cell.Tests.test_conveyor_and_color) ... ok
+test_emergency_reset (test_cell.Tests.test_emergency_reset) ... Simulated E-STOP; R to reset
+ok
+test_fk_ik (test_cell.Tests.test_fk_ik) ... ok
+test_jacobian (test_cell.Tests.test_jacobian) ... ok
+test_jam (test_cell.Tests.test_jam) ... Conveyor jam timeout
+ok
+test_manual (test_cell.Tests.test_manual) ... ok
+test_sensor_fault (test_cell.Tests.test_sensor_fault) ... Pickup sensor timeout
+ok
+test_stop_resume (test_cell.Tests.test_stop_resume) ... ok
+test_trajectory (test_cell.Tests.test_trajectory) ... ok
+test_unreachable (test_cell.Tests.test_unreachable) ... ok
+test_world_structure (test_cell.Tests.test_world_structure) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.530s
+
+OK
